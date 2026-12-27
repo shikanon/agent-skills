@@ -1,0 +1,4 @@
+interface:
+  display_name: "战斗破坏分级与灾难片分镜"
+  short_description: "按六级破坏范围设计战斗、环境反馈、灾难片分镜和中文视频提示词"
+  default_prompt: "用 $combat-destruction 设计一段从近身对撞升级到爆城级的战斗，写出可见的破坏顺序、人群反应和可直接使用的中文分镜提示词。"
