@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "skills": [
+    {
+      "id": "natural-writing",
+      "name": "去AI味",
+      "description": "写作、改稿和诊断，减少模板腔。给邮件、汇报、社媒文案、故事或口播稿去 AI 味，保留事实和作者口吻。",
+      "category": "内容创作",
+      "version": "1.0.0",
+      "publisher": "LightMao",
+      "sha256": "586db260e4005173df810a1836ef33d831717d912eb62d0638d987c27994afff",
+      "fileCount": 5,
+      "totalBytes": 11590,
+      "files": [
+        "SKILL.md",
+        "references/brief.md",
+        "references/editing.md",
+        "references/voice.md",
+        "references/review.md"
+      ]
+    },
+    {
+      "id": "short-video-storyboard",
+      "name": "短视频脚本与分镜",
+      "description": "为 3 分钟内的短视频拆解镜头。把选题、文案或口播稿写成七列分镜表，配上封面方案、拍摄清单与剪辑提示。",
+      "category": "内容创作",
+      "version": "1.0.0",
+      "publisher": "LightMao",
+      "sha256": "d6e156b286bda5b8280e235a79674e12a8864531ac4165caf7e3966ca9883a36",
+      "fileCount": 6,
+      "totalBytes": 13820,
+      "files": [
+        "SKILL.md",
+        "references/direction.md",
+        "references/shot-list.md",
+        "references/production.md",
+        "references/platforms.md",
+        "references/research.md"
+      ]
+    },
+    {
+      "id": "music-search",
+      "name": "Music Search",
+      "description": "音乐搜索、热歌榜和版本比对。可从用户授权的本地曲库查找、核验并复制歌曲，报告每个来源的查询状态。",
+      "category": "内容创作",
+      "version": "1.0.0",
+      "publisher": "LightMao",
+      "sha256": "a49528943d913245379d7c2da8592d326639c41a813a745538470accdab2fa74",
+      "fileCount": 4,
+      "totalBytes": 28942,
+      "files": [
+        "SKILL.md",
+        "references/catalog.md",
+        "references/errors.md",
+        "scripts/music_search.py"
+      ]
+    },
+    {
+      "id": "playtest-observation",
+      "name": "试玩观察记录",
+      "description": "用可复现的观察记录整理试玩问题，区分直接证据、推测和待验证项。",
+      "category": "测试",
+      "version": "1.0.0",
+      "publisher": "LightMao",
+      "sha256": "6f0e7dc8f37bcc7248c821c4a149c14e47834e2f5289127f3b1ffdcaee0f3ea2",
+      "fileCount": 2,
+      "totalBytes": 1124,
+      "files": [
+        "SKILL.md",
+        "references/observation-sheet.md"
+      ]
+    },
+    {
+      "id": "game-feature-brief",
+      "name": "玩法提案画布",
+      "description": "把一个玩法点子整理成可以快速制作和试玩验证的原型提案。",
+      "category": "策划",
+      "version": "1.0.0",
+      "publisher": "LightMao",
+      "sha256": "c831dd29dd20c0c5cc1f2290ea155de615fc43ab16dafcbd1e3195c9bf08acb8",
+      "fileCount": 2,
+      "totalBytes": 931,
+      "files": [
+        "SKILL.md",
+        "references/brief-template.md"
+      ]
+    },
+    {
+      "id": "asset-handoff-sheet",
+      "name": "素材交付清单",
+      "description": "为角色、特效和界面素材制作可供项目集成的命名、尺寸与验收清单。",
+      "category": "美术",
+      "version": "1.0.0",
+      "publisher": "LightMao",
+      "sha256": "b20e3f2d458cf456578193f400e68b9e7c93c2f37b2fb5277e1c26483d14a5d9",
+      "fileCount": 2,
+      "totalBytes": 909,
+      "files": [
+        "SKILL.md",
+        "references/asset-contract.md"
+      ]
+    },
+    {
+      "id": "interface-state-map",
+      "name": "界面状态梳理",
+      "description": "用状态表梳理加载、空列表、失败与恢复，给出用户可验证的交互验收项。",
+      "category": "程序",
+      "version": "1.0.0",
+      "publisher": "LightMao",
+      "sha256": "9416ed17cc562b31566a7ccf998f99d8bf2900808f5bad73e79d0964c0d4a9a3",
+      "fileCount": 2,
+      "totalBytes": 1135,
+      "files": [
+        "SKILL.md",
+        "references/state-matrix.md"
+      ]
+    }
+  ]
+}

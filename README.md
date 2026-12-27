@@ -2,6 +2,10 @@
 
 收录微信公众号图文排版、热歌搜索与音乐下载等技能。每个技能目录提供自己的 `SKILL.md`，运行依赖见对应文档。
 
+## LightMao 官方技能市场
+
+[浏览全部 LightMao 技能](lightmao/) · [市场清单](lightmao/catalog.json) · [Music Search（LightMao 版）](lightmao/music-search/)
+
 ## 已收录技能列表
 
 | 技能名称 | 功能说明 |
