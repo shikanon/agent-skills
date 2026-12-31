@@ -15,6 +15,7 @@ downloads/
 eggs/
 .eggs/
 lib/
+!/lightmao/linkedin-skills/lib/
 lib64/
 parts/
 sdist/

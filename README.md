@@ -6,6 +6,8 @@
 
 [浏览全部 LightMao 技能](lightmao/) · [市场清单](lightmao/catalog.json) · [Music Search（LightMao 版）](lightmao/music-search/)
 
+[精选技能](lightmao/#精选技能) · Horizon 资讯雷达、Agent Sprite Forge、UI/UX Pro Max、LinkedIn 运营工具箱
+
 ## 已收录技能列表
 
 | 技能名称 | 功能说明 |
